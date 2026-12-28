@@ -4,7 +4,7 @@
 
 const int PIN_PULSE = D1;
 const unsigned long DEBOUNCE_MS = 150;
-const unsigned long MIN_PULSE_MS = 10;
+const unsigned long MIN_PULSE_MS = 50;
 
 uint32_t lastMs = 0;
 uint32_t lowStartedAt = 0;
